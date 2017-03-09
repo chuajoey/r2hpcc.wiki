@@ -3,6 +3,8 @@
 ## Pre-requisites
 
     install.packages("devtools")
+    install.packages("RCurl")
+    install.packages("XML")
 
 ## Getting the latest package
 
