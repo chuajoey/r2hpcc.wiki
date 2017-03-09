@@ -35,7 +35,7 @@ In these examples, "updatedperson" is a table name.
 
     resp <- r2hpcc.ExecuteSQL(conn, "select * from updatedperson where city in ('TOPEKA', 'BRONSON')", 50)
 
-    resp <- r2hpcc.ExecuteSQL(conn, "select * from updatedperson where (city = 'TOPEKA' or cit = 'BRONSON')", 50)
+    resp <- r2hpcc.ExecuteSQL(conn, "select * from updatedperson where (city = 'TOPEKA' or city = 'BRONSON')", 50)
 
 ### Parameterised queries
 
