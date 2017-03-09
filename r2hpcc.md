@@ -5,7 +5,7 @@
 ### HPCC Server
 HPCC WsSQL (downloaded link https://hpccsystems.com/download/free-modules/WSSQL/)
 
-To test if your server has it installed, go to http://<ip_address>:8510
+To test if your server has it installed, go to `http://<ip_address>:8510`
 
 ### Client
     install.packages("devtools")
