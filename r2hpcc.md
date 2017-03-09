@@ -2,6 +2,10 @@
 
 ## Pre-requisites
 
+### HPCC Server
+HPCC WsSQL (downloaded link https://hpccsystems.com/download/free-modules/WSSQL/)
+
+### Client
     install.packages("devtools")
     install.packages("RCurl")
     install.packages("XML")
