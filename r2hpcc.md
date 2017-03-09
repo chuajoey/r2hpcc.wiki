@@ -56,4 +56,4 @@ In these examples, "updatedperson" is a table name.
 
 Note that although the queries are done in HPCC, further calculations are still done in R. To take full advantage of HPCC-ECL's capabilities, vector calculations and data manipulations are best done on the HPCC server.  Use the [rHpcc](https://github.com/hpcc-systems/HPCC-R) package.
 
-If want you want to do is embed your R code in HPCC-ECL, see the [ECL EMBED](https://hpccsystems.com/download/documentation/ecl-language-reference/html/EMBED_Structure.html) structure.
+If you want to embed your R code in HPCC-ECL, see the [ECL EMBED](https://hpccsystems.com/download/documentation/ecl-language-reference/html/EMBED_Structure.html) structure.
