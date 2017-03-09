@@ -45,3 +45,15 @@ In these examples, "updatedperson" is a table name.
     mylist[["zip"]] <- "66716"
     resp2 <- r2hpcc.ExecutePreparedSQL(conn, resp["Wuid"][1,1], mylist)
     resp2
+
+## To-do's
+
+* Push R data frames into new datasets in HPCC
+* Token-based authentication (rather than exposing usernames and passwords in R code)
+* Some of the functions still return JSON strings - need to be converted to R objects
+
+## Additional packages
+
+Note that although the queries are done in HPCC, further calculations are still done in R. To take full advantage of HPCC-ECL's capabilities, vector calculations and data manipulations are best done on the HPCC server.  Use the [rHpcc](https://github.com/hpcc-systems/HPCC-R) package.
+
+If want you want to do is embed your R code in HPCC-ECL, see the [ECL EMBED](https://hpccsystems.com/download/documentation/ecl-language-reference/html/EMBED_Structure.html) structure.
