@@ -30,6 +30,8 @@ To test if your server has it installed, go to `http://<ip_address>:8510`
 
 In these examples, "updatedperson" is a table name.
 
+For information on supported SQL queries, see the HPCC WsSQL User Guide in https://hpccsystems.com/download/free-modules/WSSQL
+
 ### Simple queries
 
     resp <- r2hpcc.ExecuteSQL(conn, "select city, count(*) from updatedperson group by city") 
